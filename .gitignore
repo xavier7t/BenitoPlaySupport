@@ -1,0 +1,4 @@
+.DS_Store
+Vendor/build/
+Packages/
+Vendor/sources/*.part
